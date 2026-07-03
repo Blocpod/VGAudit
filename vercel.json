@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/vendor_group_intelligence_audit_2026.html"
+    }
+  ]
+}
